@@ -6,27 +6,33 @@ const Landing = ({ children }: PropsWithChildren) => {
     <>
       <div className="landing-section" id="landingDiv">
         <div className="landing-container">
-          <div className="landing-intro">
-            <h2>Hello! I'm</h2>
-            <h1>
-              MONCY
-              <br />
-              <span>YOHANNAN</span>
-            </h1>
+          <div className="landing-left">
+            <div className="landing-intro">
+              <h2>Hello! I'm</h2>
+              <h1>
+                KOMAL
+                <br />
+                <span>GORE</span>
+              </h1>
+            </div>
           </div>
-          <div className="landing-info">
-            <h3>A Creative</h3>
-            <h2 className="landing-info-h2">
-              <div className="landing-h2-1">Designer</div>
-              <div className="landing-h2-2">Developer</div>
-            </h2>
-            <h2>
-              <div className="landing-h2-info">Developer</div>
-              <div className="landing-h2-info-1">Designer</div>
-            </h2>
+          <div className="landing-center">
+            {children}
+          </div>
+          <div className="landing-right">
+            <div className="landing-info">
+              <h3>An Aspiring</h3>
+              <h2 className="landing-info-h2">
+                <div className="landing-h2-1">Data Analyst</div>
+                <div className="landing-h2-2">Data Analyst</div>
+              </h2>
+              <h2>
+                <div className="landing-h2-info">Data Analyst</div>
+                <div className="landing-h2-info-1">Data Analyst</div>
+              </h2>
+            </div>
           </div>
         </div>
-        {children}
       </div>
     </>
   );

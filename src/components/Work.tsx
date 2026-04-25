@@ -53,23 +53,34 @@ const Work = () => {
           My <span>Work</span>
         </h2>
         <div className="work-flex">
-          {[...Array(6)].map((_value, index) => (
-            <div className="work-box" key={index}>
-              <div className="work-info">
-                <div className="work-title">
-                  <h3>0{index + 1}</h3>
-
-                  <div>
-                    <h4>Project Name</h4>
-                    <p>Category</p>
-                  </div>
+          <div className="work-box">
+            <div className="work-info">
+              <div className="work-title">
+                <h3>01</h3>
+                <div>
+                  <h4>Water Automation</h4>
+                  <p>IoT</p>
                 </div>
-                <h4>Tools and features</h4>
-                <p>Javascript, TypeScript, React, Threejs</p>
               </div>
-              <WorkImage image="/images/placeholder.webp" alt="" />
+              <h4>Description</h4>
+              <p>This project aims to reduce manual work. (2024)</p>
             </div>
-          ))}
+            <WorkImage image="/images/placeholder.webp" alt="Water Automation" />
+          </div>
+          <div className="work-box">
+            <div className="work-info">
+              <div className="work-title">
+                <h3>02</h3>
+                <div>
+                  <h4>Smart Guard Bottle</h4>
+                  <p>IoT</p>
+                </div>
+              </div>
+              <h4>Description</h4>
+              <p>An innovative product using IoT to help people stay hydrated and monitor water quality. Ensures water is safe, clean, and healthy. (2024)</p>
+            </div>
+            <WorkImage image="/images/placeholder.webp" alt="Smart Guard Bottle" />
+          </div>
         </div>
       </div>
     </div>
